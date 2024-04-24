@@ -6,6 +6,9 @@
 
 자세한 설명은 [프로젝트 설명](https://elice.notion.site/SW-2-TogeFit-483f429264d449358cbdd090d95be093) 참조 바랍니다.
 
+![Untitled](https://github.com/cozups/TogeFit/assets/58796245/0120c306-f36f-4106-a961-f984f78bbf1f)
+
+
 ### **서비스 설명**
 
 ##### 1. 기획 의도, 목적
